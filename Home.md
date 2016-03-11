@@ -2,7 +2,7 @@
 
 In order to consume the API, connect to it using the following GET commands:
 
-```js 
+```json
 api/categories                   - Get all Categories
 
 api/categories/:id               - Get category by id
